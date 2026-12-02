@@ -1,0 +1,6 @@
+{
+  "name": "SPLMS — Student Project Lifecycle Management",
+  "description": "Centralised academic platform managing student project teams, proposals, supervisor assignment, milestones, versioned documents, evaluations, and viva scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
